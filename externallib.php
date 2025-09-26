@@ -2549,7 +2549,7 @@ public static function local_sync_service_add_new_course_module_quiz(
         return new external_function_parameters(
             array(
                 'cmid' => new external_value( PARAM_TEXT, 'id of module' ),
-                'htmlbody' => new external_value( PARAM_TEXT, 'HTML name', VALUE_DEFAULT, null  ),
+                'htmlbody' => new external_value( PARAM_RAW, 'HTML name', VALUE_DEFAULT, null  ),
             )
         );
     }

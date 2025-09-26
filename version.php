@@ -23,6 +23,6 @@
  */
 defined('MOODLE_INTERNAL') || die();
 $plugin->component = 'local_sync_service';
-$plugin->version  = 20251026.01;
+$plugin->version  = 2025102613.01;
 $plugin->requires = 2021051704.00;
 $plugin->release = '1.1.0';
